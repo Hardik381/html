@@ -85,7 +85,7 @@ button:hover{
     height: 50vh;
 }
 .grid {
-    height: 100vh;
+    height: 100px;
     display: grid;
     padding: 1rem;
 
